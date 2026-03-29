@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+node_modules/
+dist/
+.vite/
+data/
+*.egg-info/
+.pytest_cache/
+.kiro
+.vscode
+.hypothesis/
